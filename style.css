@@ -1,0 +1,31 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0b2a16;color:#fff;overflow:hidden}
+#app{max-width:900px;margin:0 auto;height:100dvh;display:flex;flex-direction:column}
+.hidden{display:none!important}
+#menu{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;text-align:center}
+.logo{font-size:42px;font-weight:900;line-height:1}
+.logo span{color:#ffd700}
+.subtitle{letter-spacing:2px;font-size:12px;opacity:.8}
+.mode-btn{width:100%;max-width:420px;background:#fff;color:#111;border:0;border-radius:14px;padding:14px;cursor:pointer}
+.mode-btn small{display:block;font-size:11px;opacity:.7;margin-top:4px}
+.control-choice{margin-top:10px}
+.choice{border:2px solid #fff;background:transparent;color:#fff;padding:8px 14px;border-radius:20px;margin:4px}
+.choice.selected{background:#ffd700;color:#000;border-color:#ffd700}
+#game{flex:1;display:flex;flex-direction:column}
+#topbar{display:flex;justify-content:space-between;align-items:center;padding:8px;gap:8px}
+#topbar button{background:#fff;border:0;padding:8px 12px;border-radius:20px;font-weight:700}
+#scoreboard{background:#fff;color:#000;padding:6px 14px;border-radius:20px;font-weight:900}
+#timer{background:#000;color:#fff;padding:6px 12px;border-radius:20px;font-weight:900}
+#field-wrap{flex:1;background:#2ecc71;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#field-wrap canvas{width:100%;height:100%;display:block;background:#2ecc71}
+#gameMessage{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.85);padding:20px 30px;border-radius:14px;font-size:28px;font-weight:900;z-index:10}
+#controls{display:flex;justify-content:space-between;padding:10px;background:#0b2a16;gap:10px}
+.player-controls{flex:1;display:flex;flex-direction:column;gap:8px;align-items:center}
+.kick{background:#ffd700;border:0;padding:10px 18px;border-radius:20px;font-weight:900;width:120px}
+.control-row{display:flex;align-items:center;gap:10px}
+.joystick{width:70px;height:70px;background:rgba(255,255,255,.25);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.stick{width:32px;height:32px;background:#fff;border-radius:50%}
+.jump{background:#fff;border:0;width:60px;height:60px;border-radius:50%;font-weight:900}
+.arrows button{background:#fff;border:0;width:50px;height:50px;border-radius:12px;font-size:20px}
+#endControls{display:flex;gap:10px;justify-content:center;padding:10px}
+#endControls button{background:#ffd700;border:0;padding:12px 18px;border-radius:20px;font-weight:900}
